@@ -54,3 +54,5 @@ Vi har inga uppgifter om dig, så det finns inget hos oss att radera eller lämn
 ## Ändringar
 
 Ändras policyn uppdateras datumet ovan. Väsentliga ändringar visas i appen.
+
+Se även [villkoren](villkor).
